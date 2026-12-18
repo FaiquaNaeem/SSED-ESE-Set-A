@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: faiqua6/bookstore-frontend:1.0.0
+          image: faiqua6/bookstore-frontend:1.0.1
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
