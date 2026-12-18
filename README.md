@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Name** | Faiqua Naeem |
-| **University roll number** | [I'LL FILL THIS IN] |
+| **University roll number** | 202401100700068 |
 | **Repository (fork)** | https://github.com/FaiquaNaeem/SSED-ESE-Set-A |
 | **Cluster** | Minikube (docker driver), single node |
 | **Application URL** | http://localhost:8080 (via `kubectl port-forward`) or NodePort `30080` |
